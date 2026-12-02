@@ -25,7 +25,7 @@ Every alignment and sizing command uses the **last shape you select** as the ref
 
 | Group | Commands | What they do |
 |---|---|---|
-| **Font** | Font, Font Size, Font Color | PowerPoint's own font controls, kept at hand |
+| **Font** | Font, Font Size, Font Color, Format Painter | PowerPoint's own font controls, kept at hand. Format Painter copies the formatting of the selected text or shape to the next one you click (double-click it to apply to several) |
 | **Paragraph** | Text Align ▾, Text Direction | Align selected text, or all text in the selected shapes (left, center, right, justify), and switch it between right-to-left and left-to-right |
 | **Shapes** | Insert Shape, Shape Fill | PowerPoint's own shape controls |
 | **Arrange** | Group, Ungroup, Order ▾ | Group shapes, and bring them to the front, forward, backward or to the back |
@@ -165,7 +165,7 @@ Every push to `main` builds the add-in and publishes it to GitHub Pages
 
 | المجموعة | الأوامر | الوظيفة |
 |---|---|---|
-| **الخط** | الخط، حجم الخط، لون الخط | أدوات الخط الأصلية في PowerPoint في متناول يدك |
+| **الخط** | الخط، حجم الخط، لون الخط، نسخ التنسيق | أدوات الخط الأصلية في PowerPoint في متناول يدك. ينسخ «نسخ التنسيق» تنسيق النص أو الشكل المحدد إلى ما تنقر عليه بعده (انقر عليه نقرًا مزدوجًا لتطبيقه على أكثر من عنصر) |
 | **الفقرة** | محاذاة النص ▾، اتجاه النص | محاذاة النص المحدد، أو كل النص في الأشكال المحددة (يسار، توسيط، يمين، ضبط)، وتبديل اتجاهه بين اليمين إلى اليسار واليسار إلى اليمين |
 | **الأشكال** | إدراج شكل، تعبئة الشكل | أدوات الأشكال الأصلية في PowerPoint |
 | **تنظيم** | تجميع، فك التجميع، الترتيب ▾ | تجميع الأشكال، وإحضارها إلى الأمام أو للأمام، أو إرسالها للخلف أو إلى الخلف |

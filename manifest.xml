@@ -47,6 +47,7 @@
                 <!-- Built-in PowerPoint controls (AddinCommands 1.3). IDs from github.com/OfficeDev/office-control-ids -->
                 <OfficeControl id="Font"/>
                 <OfficeControl id="FontSize"/>
+                <OfficeControl id="FormatPainter"/>
               </Group>
               <Group id="Nasaq.TextGroup">
                 <Label resid="TextGroup.Label"/>

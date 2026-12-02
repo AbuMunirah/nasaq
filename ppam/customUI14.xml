@@ -11,6 +11,7 @@
             <control idMso="Font"/>
             <control idMso="FontSize"/>
             <control idMso="FontColorPicker"/>
+            <control idMso="FormatPainter"/>
           </box>
         </group>
 
